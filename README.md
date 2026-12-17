@@ -17,4 +17,4 @@ End-to-end analytics project analyzing **150,000 ride-booking records** across t
 - `cleaned_ncr_ride_bookings_.csv` – Cleaned dataset used for analysis
 ```[cite: 16]
 
-Send a screenshot once you've uploaded them (or if any file is too large), and we'll pin this repo to your profile!
+
