@@ -1,5 +1,3 @@
-# uber-ncr-mobility-intelligence
-Analyzed ~150,000 NCR ride-booking records using Python and Pandas, with an interactive Power BI dashboard to explore booking and mobility patterns
 # Uber NCR Mobility Intelligence
 
 End-to-end analytics project analyzing **150,000 ride-booking records** across the Delhi-NCR tri-city region using Python, Pandas, and Power BI.
